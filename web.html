@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Molla Ahmad Hasan — Profile</title>
+  <meta name="description" content="Profile website for Molla Ahmad Hasan — Electrical and Electronic Engineering student, with experience in robotics, content writing, and student leadership." />
+  <style>
+    :root {
+      --bg: #0f1220;
+      --panel: #151833;
+      --card: #1b1f45;
+      --text: #eaf0ff;
+      --muted: #b6c0e0;
+      --accent: #6aa9ff;
+      --accent-2: #9b7bff;
+      --border: #2a2f62;
+      --chip: #232860;
+      --success: #59d18c;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --panel: #f6f7fb;
+        --card: #f9faff;
+        --text: #0c1226;
+        --muted: #46507a;
+        --accent: #2463eb;
+        --accent-2: #7c3aed;
+        --border: #e5e8f5;
+        --chip: #eef1fb;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    .hero {
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(106,169,255,0.15), transparent),
+                  radial-gradient(900px 500px at 90% 20%, rgba(155,123,255,0.16), transparent);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .hero-top { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .avatar {
+      width: 84px; height: 84px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      user-select: none;
+    }
+    .title h1 { margin: 0; font-size: 28px; letter-spacing: 0.2px; }
+    .title p { margin: 6px 0 0; color: var(--muted); }
+    .chips { margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .chip {
+      background: var(--chip); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 10px; border-radius: 999px; font-size: 13px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 18px; }
+    .card p { margin: 8px 0; line-height: 1.6; color: var(--muted); }
+    .list { display: grid; gap: 10px; }
+    .list-item {
+      padding: 12px; border-radius: 12px; border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(106,169,255,0.06), transparent);
+    }
+    .list-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .muted { color: var(--muted); font-size: 14px; }
+
+    .section { margin-top: 22px; }
+    .section h2 { margin: 0 0 10px; font-size: 18px; }
+
+    .timeline { display: grid; gap: 14px; }
+    .role { border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: var(--panel); }
+    .role .top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .role .top strong { font-size: 15px; }
+    .role .meta { font-size: 13px; color: var(--muted); }
+    .role .org { color: var(--accent-2); font-weight: 600; font-size: 14px; margin-top: 6px; }
+    .role .place { font-size: 13px; color: var(--muted); }
+
+    .footer {
+      margin-top: 26px; padding: 16px; border: 1px solid var(--border);
+      border-radius: 12px; background: var(--panel); color: var(--muted);
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--chip); color: var(--text); font-size: 14px; text-decoration: none;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff; border: none;
+      box-shadow: 0 6px 18px rgba(36,99,235,0.35);
+    }
+    .tagline { font-size: 14px; }
+    .success { color: var(--success); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="avatar" aria-hidden="true">MH</div>
+        <div class="title">
+          <h1>Molla Ahmad Hasan</h1>
+          <p>BSc in Electrical and Electronic Engineering, Jashore University of Science and Technology (JUST) — Jessore, Khulna, Bangladesh</p>
+          <div class="chips">
+            <span class="chip">Embedded Systems</span>
+            <span class="chip">Python</span>
+            <span class="chip">MATLAB</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Summary</h2>
+          <p>
+            Welcome to my profile! I'm an Electrical and Electronic Engineering student, passionate about learning new skills to enrich myself and contribute to impactful projects.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Contact</h2>
+          <div class="list">
+            <div class="list-item">
+              <h3>Email</h3>
+              <p class="muted"><a href="mailto:mollaahmadhasan@gmail.com">mollaahmadhasan@gmail.com</a></p>
+            </div>
+            <div class="list-item">
+              <h3>LinkedIn</h3>
+              <p class="muted"><a href="https://www.linkedin.com/in/ah-molla" target="_blank" rel="noopener">www.linkedin.com/in/ah-molla</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Experience</h2>
+
+        <div class="timeline">
+          <div class="role">
+            <div class="top">
+              <strong>JUST Robo Society</strong>
+              <span class="meta">4 years 8 months</span>
+            </div>
+            <div class="org">Roles</div>
+            <div class="muted">Vice President — October 2024 – Present (1 year)</div>
+            <div class="muted">Treasurer — September 2023 – September 2024 (1 year 1 month)</div>
+            <div class="muted">General Member — February 2021 – September 2023 (2 years 8 months)</div>
+            <div class="place">Jessore, Khulna, Bangladesh</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>Startup Khulna</strong>
+              <span class="meta">4 years 6 months</span>
+            </div>
+            <div class="org">Roles</div>
+            <div class="muted">Content Writer — August 2021 – Present (4 years 2 months)</div>
+            <div class="muted">Campus Coordinator (JUST) — April 2021 – July 2021 (4 months)</div>
+            <div class="place">Khulna, Bangladesh</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>IEEE JUST Student Branch</strong>
+              <span class="meta">1 year 5 months</span>
+            </div>
+            <div class="muted">Secretary — April 2023 – August 2024</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>Tech Topia</strong>
+              <span class="meta">1 year 4 months</span>
+            </div>
+            <div class="muted">Chief Operations Officer — January 2022 – April 2023</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>Youth In Digital Awareness (YDA)</strong>
+              <span class="meta">1 year</span>
+            </div>
+            <div class="muted">Campus Ambassador — July 2021 – June 2022</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>RoboAdda</strong>
+              <span class="meta">7 months</span>
+            </div>
+            <div class="muted">Campus Ambassador — June 2021 – December 2021</div>
+          </div>
+
+          <div class="role">
+            <div class="top">
+              <strong>YSSE — Global Education Summit 2021</strong>
+              <span class="meta">1 month</span>
+            </div>
+            <div class="muted">Event Ambassador — August 2021</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid">
+        <div class="card">
+          <h2>Education</h2>
+          <div class="list">
+            <div class="list-item">
+              <h3>Jashore University of Science and Technology (JUST)</h3>
+              <p class="muted">Bachelor of Science, Electrical and Electronic Engineering — 2020–2025</p>
+            </div>
+            <div class="list-item">
+              <h3>Khulna Public College</h3>
+              <p class="muted">Higher Secondary Certificate, Science — 2016–2018</p>
+            </div>
+            <div class="list-item">
+              <h3>Bagerhat Govt. High School</h3>
+              <p class="muted">Secondary School Certificate, Science — 2008–2016</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Certifications</h2>
+          <div class="list">
+            <div class="list-item">
+              <h3>Programming for Everybody (Getting Started with Python)</h3>
+              <p class="muted">Coursera</p>
+            </div>
+            <div class="list-item">
+              <h3>AI For Everyone</h3>
+              <p class="muted">Coursera</p>
+            </div>
+            <div class="list-item">
+              <h3>Introduction to Augmented Reality and ARCore</h3>
+              <p class="muted">Coursera</p>
+            </div>
+            <div class="list-item">
+              <h3>An Introduction to Programming the Internet of Things (IoT) — Specialization</h3>
+              <p class="muted">Coursera</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Top skills</h2>
+        <div class="chips" aria-label="Top skills">
+          <span class="chip">Embedded Systems</span>
+          <span class="chip">Python (Programming Language)</span>
+          <span class="chip">MATLAB</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="tagline">Open to opportunities in embedded systems, IoT, and software for hardware. <span class="success">Let’s connect.</span></div>
+      <div class="btns">
+        <a class="btn primary" href="mailto:mollaahmadhasan@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/ah-molla" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
